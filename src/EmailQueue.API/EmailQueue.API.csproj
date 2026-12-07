@@ -1,5 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
-
     <PropertyGroup>
         <InformationalVersion>2026.10.30</InformationalVersion>
     </PropertyGroup>
@@ -42,5 +41,4 @@
         <ProjectReference Include="..\EmailQueue.SqliteMigrations\EmailQueue.SqliteMigrations.csproj" />
         <ProjectReference Include="..\EmailQueue.SqlServerMigrations\EmailQueue.SqlServerMigrations.csproj" />
     </ItemGroup>
-
 </Project>
