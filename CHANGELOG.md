@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026.12.9] - 2026-12-09
+
+- Upgraded to .NET 11.
+
 ## [2026.10.30] - 2026-10-30
 
 - Added SQL Server as an optional database provider.
@@ -67,3 +71,4 @@ First production version.
 [2026.7.22]: https://github.com/gaepdit/email-queue/releases/tag/v2026.7.22
 [2026.10.20]: https://github.com/gaepdit/email-queue/releases/tag/v2026.10.20
 [2026.10.30]: https://github.com/gaepdit/email-queue/releases/tag/v2026.10.30
+[2026.12.9]: https://github.com/gaepdit/email-queue/releases/tag/v2026.12.9
